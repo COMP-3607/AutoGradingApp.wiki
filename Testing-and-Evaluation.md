@@ -1,2 +1,3 @@
 Test Cases and Suites:
 
+JUnit testing was implemented to conduct unit and integration testing for the AutoGrading App. Test classes related to the Java code submitted by the student will utilize the test data from javaTestData.txt to ensure the functionality of all related app classes. Presently there is a test class with a test suite for Java class SubmissionClassCreator which is a component in the program's Factory pattern. 
