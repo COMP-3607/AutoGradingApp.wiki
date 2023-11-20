@@ -10,3 +10,6 @@ The classes that implement the Template pattern are neatly packaged in TestTempl
 
 Observer Pattern
 
+URL to class diagram:
+
+
