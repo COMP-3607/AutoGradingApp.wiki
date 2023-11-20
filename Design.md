@@ -11,6 +11,9 @@ The classes that implement the Template pattern are neatly packaged in TestTempl
 Observer Pattern
 The classes that implement the Observer pattern are located in TestObjectFactory. This pattern was used to moniteor the changing pass or fail states of objects that are being tested which will then notify the appropriate classes responsible for storing the results of a student submission which will be printed to the user in PDF format.
 
+SOLID Principles:
+All SOLID principles were adhered to in the making of this app. The more prevalent application of the principles were the Open/Close principle for aspects like file reading and some design patterns, Single Responsibility that was applied to classes like App, AutoGrader or SchemeCreator classes which were dedicated to one task.
+
 URL to class diagram:
 https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=AutoGrader_ClassDiagram#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1vbMKbumFlZOkii4LTfrtlo5xemoxpMpb%26export%3Ddownload
 
