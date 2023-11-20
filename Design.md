@@ -11,5 +11,5 @@ The classes that implement the Template pattern are neatly packaged in TestTempl
 Observer Pattern
 
 URL to class diagram:
-
+https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=AutoGrader_ClassDiagram#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1vbMKbumFlZOkii4LTfrtlo5xemoxpMpb%26export%3Ddownload
 
