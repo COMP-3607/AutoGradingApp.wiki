@@ -13,3 +13,4 @@ Observer Pattern
 URL to class diagram:
 https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=AutoGrader_ClassDiagram#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1vbMKbumFlZOkii4LTfrtlo5xemoxpMpb%26export%3Ddownload
 
+![AutoGrader_ClassDiagram](https://github.com/COMP-3607/AutoGradingApp/assets/77939053/80b270da-727a-4997-8687-40c5aa6eb62c)
