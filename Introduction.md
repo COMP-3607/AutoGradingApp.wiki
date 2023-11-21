@@ -3,8 +3,8 @@ Group Members:
 2. Sourav Mohammed 
 3. Lewis Thomas
 4. Jovani Julien-Highley
-5.
-6.
+5. 
+6. Anwaar Samai
 
 Project Scope:
 
