@@ -1,6 +1,6 @@
 Major Requirements: Read in a zip file filled with student submission zip files as well as a pdf mark scheme. Test the various aspects of each submission. Produce a pdf report on the student's submission in which their code was broken down to show where they lost marks.
 
-Target Students: Any person that attempts Object Oriented Programming I assignment #1.
+Target Students: Person's that attempts Object Oriented Programming I assignment #1.
 
 Use case: Grading Object-Oriented Programming Assignment #1 Actor: Lecturer of the course
 
